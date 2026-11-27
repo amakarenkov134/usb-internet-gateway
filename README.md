@@ -135,24 +135,6 @@ NetworkManager.
 Резервные копии могут содержать секреты исходных профилей NetworkManager.
 Они хранятся вне репозитория в каталоге root и не предназначены для публикации.
 
-## Публикация на GitHub
-
-Создайте пустой репозиторий `usb-internet-gateway` в своём аккаунте.
-Команды ниже выполняются самостоятельно после проверки файлов:
-
-```bash
-git init -b main
-git add README.md docs/guide.md usb_gateway.py .gitignore
-git commit -m "Add interactive USB internet gateway setup"
-git remote add origin git@github.com:YOUR_USERNAME/usb-internet-gateway.git
-git push -u origin main
-```
-
-Замените `YOUR_USERNAME`. Лицензия пока не выбрана; перед открытой публикацией
-определите условия распространения и добавьте файл `LICENSE`.
-
-## Статус проверки
-
 При создании проекта выполнялось чтение кода и документации системных API.
 Скрипт, тесты и анализаторы не запускались; установка на работающий шлюз
 не выполнялась. Проверки `check`, отключения USB, смены телефона/модема,
